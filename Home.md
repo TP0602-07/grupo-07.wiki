@@ -9,6 +9,7 @@ El proyecto trata de un motor de generación de juegos que permita prototipar ju
 + [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki#instalacion-del-proyecto]]
 + [[Ejecucion de los juego|https://github.com/TP0602-07/grupo-07/wiki#ejecucion-de-los-juegos]]
 + [[Git workflow|https://github.com/TP0602-07/grupo-07/wiki#git-workflow]]
++ [[Patrones|https://github.com/TP0602-07/grupo-07/wiki#patrones]]
 
 
 ## Tecnologias
@@ -63,3 +64,11 @@ Los branches de soporte seran:
 * release branches: branches particulares de cada release/entrega.
 
 Para mayor detalle del mismo se puede consultar http://nvie.com/posts/a-successful-git-branching-model/
+
+
+## Patrones
+Durante el desarrollo del trabajo practica se hizo uso de diferentes patrones de diseño para resolver diferentes problemas surgidos.
+
+En las clases encargadas de la lectura de JSONs de configuracion se utilizo el patron Template Method, resolviendo toda la logica comun a la lectura en una clase madre abstracta e implementando metodos abstractos de la misma en las clases hijas.
+Se utilizo tambien el patron Factory para la creacion de los objetos relacionados a las reglas y Builder para la creacion del tablero.
+Para resolver la implementacion de la funcionalidad UNDO se utilizo el patron command.
