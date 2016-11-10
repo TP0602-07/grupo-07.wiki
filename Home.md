@@ -2,9 +2,9 @@
 
 Proyecto de Trabajo Practico grupal de Técnicas de Diseño del grupo 07.
 
-+ [[Tecnologias|https://github.com/TP0602-07/grupo-07/wiki/_new#tecnologias]]
-+ [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki/_new#instalacion-del-proyecto]]
-+ [[Git workflow|https://github.com/TP0602-07/grupo-07/wiki/_new#git-workflow]]
++ [[Tecnologias|https://github.com/TP0602-07/grupo-07/wiki#tecnologias]]
++ [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki#instalacion-del-proyecto]]
++ [[Git workflow|https://github.com/TP0602-07/grupo-07/wiki#git-workflow]]
 
 
 ## Tecnologias
