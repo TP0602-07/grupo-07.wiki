@@ -2,6 +2,9 @@
 
 Proyecto de Trabajo Practico grupal de Técnicas de Diseño del grupo 07.
 
+El proyecto trata de un motor de generación de juegos que permita prototipar juegos similares a los de la [revista Nikoli](https://en.wikipedia.org/wiki/Nikoli).
+
+
 + [[Tecnologias|https://github.com/TP0602-07/grupo-07/wiki#tecnologias]]
 + [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki#instalacion-del-proyecto]]
 + [[Ejecucion de los juego|https://github.com/TP0602-07/grupo-07/wiki#ejecucion-de-los-juegos]]
