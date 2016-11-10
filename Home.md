@@ -4,6 +4,7 @@ Proyecto de Trabajo Practico grupal de Técnicas de Diseño del grupo 07.
 
 + [[Tecnologias|https://github.com/TP0602-07/grupo-07/wiki#tecnologias]]
 + [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki#instalacion-del-proyecto]]
++ [[Ejecucion de los juego|https://github.com/TP0602-07/grupo-07/wiki#ejecucion-de-los-juegos]]
 + [[Git workflow|https://github.com/TP0602-07/grupo-07/wiki#git-workflow]]
 
 
@@ -29,6 +30,18 @@ El segundo paso es hacer un build del proyecto, para esto en una terminal se deb
 
 `gradlew clean build`
 
+## Ejecucion de los juegos
+
+Una vez completa la instalacion del juego, se podra ejecutar utilizando el siguiente comando en la terminal (estando ubicado en la carpeta root del proyecto)
+
+``
+
+Alli es donde podra elegir el juego a jugar.
+
+Hay que tener en cuenta que los juegos utilizan archivos JSONs para configurar el tablero y sus reglas. De la misma forma los juegos se ejecutan siguiendo jugadas detalladas en el JSON de jugadas. Por todo esto, es indispensable contar con los siguientes archivos:
++ $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-board.json
++ $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-rules.json
++ $ROOT_PROYECTO/src/main/resources/plays/$NOMBRE_JUEGO-plays.json
 
 ## Git workflow
 
