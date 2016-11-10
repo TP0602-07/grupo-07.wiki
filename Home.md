@@ -26,13 +26,13 @@ Las tecnologias usadas en el desarrollo del proyecto fueron las siguientes:
 
 En primer lugar se debe hacer un clone del repositorio del proyecto en la maquina local en la cual se desea ejecutar.
 
-El segundo paso es hacer un build del proyecto, para esto en una terminal se debe ubicarse en la carpeta root del proyecto y ejecutar
+El segundo paso es hacer un build del proyecto, para esto en una terminal se debe ubicarse en la carpeta raiz del proyecto y ejecutar
 
 `gradlew clean build`
 
 ## Ejecucion de los juegos
 
-Una vez completa la instalacion del juego, se podra ejecutar utilizando el siguiente comando en la terminal (estando ubicado en la carpeta root del proyecto)
+Una vez completa la instalacion del juego, se podra ejecutar utilizando el siguiente comando en la terminal (estando ubicado en la carpeta raiz del proyecto)
 
 ``
 
@@ -42,6 +42,10 @@ Hay que tener en cuenta que los juegos utilizan archivos JSONs para configurar e
 + $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-board.json
 + $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-rules.json
 + $ROOT_PROYECTO/src/main/resources/plays/$NOMBRE_JUEGO-plays.json
+
+Si alguno de estos archivos no se encuentra la aplicacion le informara un error.
+
+Al finalizar una ejecucion correcto, en la carpeta raiz del proyecto podra encontrar un archivo $NOMBRE_JUEGO-plays-result.json con el detalle de cada jugada ejecutada.
 
 ## Git workflow
 
