@@ -34,13 +34,13 @@ El segundo paso es hacer un build del proyecto, para esto en una terminal se deb
 
 `gradlew clean build`
 
+Una vez realizado esto, se debera configurar el proyecto en el IDE IntellijIDEA. Para esto se debe hacer un import del proyecto seleccionandolo como proyecto gradle.
+
 ## Ejecucion de los juegos
 
-Una vez completa la instalacion del juego, se podra ejecutar utilizando el siguiente comando en la terminal (estando ubicado en la carpeta raiz del proyecto)
+Una vez completa la instalacion del juego y su configuracion en IntellijIDEA, se podra correr el juego ejecutando la clase principal NikoliMain.
 
-``
-
-Alli es donde podra elegir el juego a jugar.
+Alli es donde podra elegir el juego a jugar en la terminal.
 
 Hay que tener en cuenta que los juegos utilizan archivos JSONs para configurar el tablero y sus reglas. De la misma forma los juegos se ejecutan siguiendo jugadas detalladas en el JSON de jugadas. Por todo esto, es indispensable contar con los siguientes archivos:
 + $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-board.json
