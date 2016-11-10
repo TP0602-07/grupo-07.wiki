@@ -2,7 +2,7 @@
 
 Este juego fue pensado para la ultima entrega, utilizando reglas ya conocidas.
 
-
+![](images/new-game.jpg)
 
 ## Reglas
 1) Las regiones deben sumar la cantidad especificada (tener en cuenta que las celdas pueden pertenecer a más de una región)
