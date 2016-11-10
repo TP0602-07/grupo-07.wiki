@@ -7,7 +7,7 @@ El proyecto trata de un motor de generación de juegos que permita prototipar ju
 
 + [[Tecnologias|https://github.com/TP0602-07/grupo-07/wiki#tecnologias]]
 + [[Instalacion del proyecto|https://github.com/TP0602-07/grupo-07/wiki#instalacion-del-proyecto]]
-+ [[Ejecucion de los juego|https://github.com/TP0602-07/grupo-07/wiki#ejecucion-de-los-juegos]]
++ [[Ejecucion de los juegos|https://github.com/TP0602-07/grupo-07/wiki#ejecucion-de-los-juegos]]
 + [[Git workflow|https://github.com/TP0602-07/grupo-07/wiki#git-workflow]]
 + [[Patrones|https://github.com/TP0602-07/grupo-07/wiki#patrones]]
 
