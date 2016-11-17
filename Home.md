@@ -93,7 +93,7 @@ Las reglas utilizadas por cada juego fueron
 + NonContiguousEmptyInterRegionRule
 + PassedRegionRule
 
-niKoli2019
+### niKoli2019
 + SumRule
 + NonContiguousEmptyInterRegionRule
 
