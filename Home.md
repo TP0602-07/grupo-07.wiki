@@ -65,10 +65,58 @@ Los branches de soporte seran:
 
 Para mayor detalle del mismo se puede consultar http://nvie.com/posts/a-successful-git-branching-model/
 
+## Ejecucion de los juegos
+
+Una vez completa la instalacion del juego y su configuracion en IntellijIDEA, se podra correr el juego ejecutando la clase principal NikoliMain.
+
+Alli es donde podra elegir el juego a jugar en la terminal.
+
+
+# Crear un nuevo juego
+
+Cuando encaramos el diseño del motor de juegos, lo hicimos de la manera más genérica posible para facilitar la creación de nuevos juegos con nuevas reglas y nuevas disposiciones de tablero. Por ello los pasos para la creación de un nuevo juego (con reglas ya conocidas, implementadas en los juegos que ya tiene incorporado el motor) se explican a continuación.
+Hay que tener en cuenta que los juegos utilizan archivos JSONs para configurar el tablero y sus reglas. De la misma forma los juegos se ejecutan siguiendo jugadas detalladas en el JSON de jugadas. Por todo esto, es indispensable contar con los siguientes archivos:
++ $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-board.json
++ $ROOT_PROYECTO/src/main/resources/configurationFiles/$NOMBRE_JUEGO/$NOMBRE_JUEGO-rules.json
++ $ROOT_PROYECTO/src/main/resources/plays/$NOMBRE_JUEGO-plays.json
+
+Si alguno de estos archivos no se encuentra la aplicacion le informara un error.
+
+# Una alternativa de CountryRoad
+
+Al desarrollar el conocido juego CountryRoad, implementamos una variante de este, agregandole una nueva regla. Esta es, que el circuito que se arma debe ser "sin levantar el lápiz". Es decir, la celda dibujada debe ser contigua horizontal o verticalmente a la anterior, y cuando se cierra el circuito, el mismo debe ser por donde fue su comienzo.
+La regla que realiza esta validación fue llamada CorrectCircuitRule
+
+## Reglas
+
+Cada juego tiene reglas asociadas, las cuales deben cumplirse para no perder. El chequeo de estas reglas, se realizan jugada tras jugada, es decir, si el jugador se equivoca antes de terminar el juego, no se espera a ese momento para comunicarle si ganó o perdió, sino que instantáneamente después de la jugada es notificado en caso una mala jugada.
+Las reglas utilizadas por cada juego fueron
+
+ Sudoku
++ NonRepeatNumberRule
+
+Kakuro
++ NonRepeatNumberRule
++ SumRule
+
+IshiNoHeya
++ NotRepeatNumberRule
++ RegioMultiplicationRule
+
+CountryRoad
++ CorrectCircuitRule
++ NonContiguousEmptyInterRegionRule
++ PassedRegionRule
+
+niKoli2019
++ SumRule
++ NonContiguousEmptyInterRegionRule
 
 ## Patrones
-Durante el desarrollo del trabajo practica se hizo uso de diferentes patrones de diseño para resolver diferentes problemas surgidos.
+Durante el desarrollo del trabajo práctico se hizo uso de diferentes patrones de diseño para resolver diferentes problemas surgidos.
 
 En las clases encargadas de la lectura de JSONs de configuracion se utilizo el patron Template Method, resolviendo toda la logica comun a la lectura en una clase madre abstracta e implementando metodos abstractos de la misma en las clases hijas.
 Se utilizo tambien el patron Factory para la creacion de los objetos relacionados a las reglas y Builder para la creacion del tablero.
 Para resolver la implementacion de la funcionalidad UNDO se utilizo el patron command.
+
+
